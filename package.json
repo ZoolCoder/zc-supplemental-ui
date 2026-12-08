@@ -24,14 +24,14 @@
   "dependencies": {
     "@asciidoctor/tabs": "1.0.0-beta.6",
     "@resvg/resvg-js": "2.6.2",
-    "turndown": "7.2.4",
+    "turndown": "7.2.5",
     "turndown-plugin-gfm": "1.0.2"
   },
   "devDependencies": {
-    "@antora/cli": "3.2.1",
+    "@antora/cli": "3.2.3",
     "@antora/lunr-extension": "1.0.0-alpha.13",
     "@antora/pdf-extension": "1.0.1",
-    "@antora/site-generator": "3.2.1",
+    "@antora/site-generator": "3.2.3",
     "@highlightjs/cdn-assets": "11.12.0"
   }
 }
